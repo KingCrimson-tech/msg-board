@@ -1,0 +1,17 @@
+<html>
+  <head>
+    <title><%= title %></title>
+  </head>
+  <body>
+    <h1><%= title %></h1>
+    <div class="messages">
+      <% messages.forEach(message => { %>
+        <div class="message">
+          <p><strong><%= message.user %>:</strong> <%= message.text %></p>
+          <span class="timestamp"><%= message.added %></span>
+        </div>
+      <% }) %>
+    </div>
+    <button><a href="/new">New Message</a></button>
+  </body>
+</html>
